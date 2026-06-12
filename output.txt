@@ -1,0 +1,11 @@
+                                  Review Sentiment
+0  Amazing product and excellent quality  Positive
+1                    Very bad experience  Negative
+2                           Worth buying  Positive
+3                         Waste of money  Negative
+4                        Average product  Negative
+5                      Excellent service  Positive
+6                               Not good  Negative
+7                    I love this product  Positive
+8                       Terrible quality  Negative
+9                     Best purchase ever  Positive
